@@ -323,9 +323,9 @@ main {
   background-color: #242424;
   border: 1px solid rgba(255, 255, 255, 0.05);
   box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-  padding: 16px 0;
+  padding: 12px;
   border-radius: 8px;
-  width: 200px;
+  width: 280px;
   opacity: 0;
   visibility: hidden;
   transform: translateY(10px);
@@ -476,6 +476,65 @@ main {
   border-radius: 20px;
   padding: 10px 0 !important;
   margin-top: 8px;
+}
+
+/* Custom Dropdown Brand Styling */
+.brand-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  transition: var(--transition-fast);
+}
+.brand-dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.dropdown-brand-logo {
+  height: 36px;
+  width: auto;
+}
+.dropdown-brand-info {
+  display: flex;
+  flex-direction: column;
+}
+.dropdown-brand-name {
+  font-family: var(--font-headings);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+}
+.dropdown-brand-tag {
+  font-size: 10px;
+  color: var(--grey);
+  margin-top: 2px;
+}
+
+.mobile-brand-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px !important;
+  background-color: rgba(255, 255, 255, 0.02);
+  border-radius: 6px;
+  width: 100%;
+}
+.mobile-dropdown-brand-logo {
+  height: 28px;
+  width: auto;
+}
+.mobile-dropdown-brand-info {
+  display: flex;
+  flex-direction: column;
+}
+.mobile-dropdown-brand-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+}
+.mobile-dropdown-brand-tag {
+  font-size: 9px;
+  color: var(--grey);
 }
 
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="500" height="120">
+  <defs>
+    <linearGradient id="alloyBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0078B6" />
+      <stop offset="100%" stop-color="#005E8F" />
+    </linearGradient>
+    <linearGradient id="alloyGreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8CC63F" />
+      <stop offset="100%" stop-color="#7BAE22" />
+    </linearGradient>
+  </defs>
+  <!-- Icon: Modern modular overlapping glass partition panels forming an 'A' -->
+  <g transform="translate(15, 15)">
+    <!-- Glass Pane Left (Blue) -->
+    <path d="M 20,10 L 45,10 L 35,70 L 10,70 Z" fill="url(#alloyBlueGrad)" opacity="0.8" />
+    <!-- Glass Pane Right (Green) -->
+    <path d="M 50,10 L 75,10 L 65,70 L 40,70 Z" fill="url(#alloyGreenGrad)" opacity="0.8" />
+    <!-- Sleek Connector joint/frame line representing high-end partition framework -->
+    <line x1="20" y1="40" x2="65" y2="40" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9" />
+  </g>
+  <!-- Text Elements -->
+  <text x="120" y="52" font-family="'Poppins', sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="1.5">ALLOY</text>
+  <text x="120" y="80" font-family="'Outfit', sans-serif" font-size="14" font-weight="600" fill="#8CC63F" letter-spacing="3.5">GLASS PARTITIONS</text>
+  <!-- Tagline -->
+  <text x="120" y="98" font-family="'Outfit', sans-serif" font-size="10" font-weight="400" fill="#8A8A8A" letter-spacing="1.5">PREMIUM PARTITION SOLUTIONS</text>
+</svg>
